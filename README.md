@@ -91,6 +91,9 @@ The script tracks progress automatically:
 --no-images             Skip downloading DALL-E images
 --no-canvas             Skip downloading canvas documents
 --no-attachments        Skip downloading other file attachments
+--no-library            Skip downloading ChatGPT Library files
+--official              Export directly in OpenAI's official data export format (compatible with OpenAI's index.html viewer)
+--pack-official         Offline mode: convert an existing export directory into OpenAI's official format
 --no-user-dir           Do not nest exports inside a user ID subdirectory
 --max <n>               Only download the next N conversations this session (also -N, e.g. -7)
 --conv <ids>            Only download specific conversation ID(s), comma-separated
